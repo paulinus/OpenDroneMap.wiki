@@ -28,5 +28,9 @@ cd ..
 
 The SLAM algorithm requires the camera to be calibrated.  It is difficult to extract calibration parameters from the video's metadata as we do when using still images.  Thus, it is required to run a calibration procedure that will compute the calibration from a video of a checkerboard.
 
+**Recording the calibration video:**  Display this [chessboard pattern](http://www.vision.caltech.edu/bouguetj/calib_doc/htmls/pattern.pdf) on a large screen, or [print it on a large paper and stick it on a flat surface](http://www.instructables.com/id/How-to-make-a-camera-calibration-pattern/).  Now record a video pointing the camera to the chessboard.
+![chessboard shot](https://dl.dropboxusercontent.com/u/2801164/odm/chessboard_sample.jpg)
+  While recording move the camera to both sides and up and down always maintaining the entire pattern framed.  The goal is to capture the pattern from different points of views.  The resulting video should look like [this](https://dl.dropboxusercontent.com/u/2801164/odm/chessboard.mp4).
+
 
 # Running OpenDroneMap from a video
