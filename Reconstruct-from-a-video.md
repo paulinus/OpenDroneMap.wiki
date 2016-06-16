@@ -56,3 +56,14 @@ Keep this text.  We will use it on the next section.
 
 
 # Running OpenDroneMap from a video
+
+We are now ready to run the OpenDroneMap pipeline from a video.  For this we need the video and a config file for ORB_SLAM2.  Here's an [example `config.yaml`](https://dl.dropboxusercontent.com/u/2801164/odm/config.yaml).  Before using it, copy-paste the calibration parameters for your camera that you just computed on the previous section.
+
+Put the video and the `config.yaml` file on an empty folder.  Then run OpenDroneMap using the following command
+```
+python run.py --project-path PATH_TO_PROJECT --video VIDEO_FILE_NAME.mp4 --slam-config config.yaml --resize-to VIDEO_WIDTH
+```
+where `PATH_TO_PROJECT` is the path to the folder containing the video and config file, VIDEO_FILE_NAME is the name of your video, and `VIDEO_WIDTH` is the width of your video (for example, 1920 for an HD video).
+
+That command will run the pipeline starting with SLAM and continuing with stereo matching and mesh reconstruction and texturing.
+
