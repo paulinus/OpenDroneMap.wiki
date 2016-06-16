@@ -28,7 +28,7 @@ cd ..
 
 The SLAM algorithm requires the camera to be calibrated.  It is difficult to extract calibration parameters from the video's metadata as we do when using still images.  Thus, it is required to run a calibration procedure that will compute the calibration from a video of a checkerboard.
 
-We will start by **recording the calibration video**.  Display this [chessboard pattern](http://www.vision.caltech.edu/bouguetj/calib_doc/htmls/pattern.pdf) on a large screen, or [print it on a large paper and stick it on a flat surface](http://www.instructables.com/id/How-to-make-a-camera-calibration-pattern/).  Now record a video pointing the camera to the chessboard.
+We will start by **recording the calibration video**.  Display this [chessboard pattern](https://dl.dropboxusercontent.com/u/2801164/odm/chessboard.pdf) on a large screen, or [print it on a large paper and stick it on a flat surface](http://www.instructables.com/id/How-to-make-a-camera-calibration-pattern/).  Now record a video pointing the camera to the chessboard.
 
 ![chessboard shot](https://dl.dropboxusercontent.com/u/2801164/odm/chessboard_sample.jpg)
 
