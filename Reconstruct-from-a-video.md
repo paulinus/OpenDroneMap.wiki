@@ -10,6 +10,7 @@ By default, OpenDroneMap does not build the SLAM module.  To build it we need to
 
 **Build SLAM dependencies**
 ```
+sudo apt-get install libglew-dev
 cd SuperBuild/build
 cmake -DODM_BULID_SLAM=ON .
 make
